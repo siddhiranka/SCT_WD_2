@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title> Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="app">
+        <h1>Calculator</h1>
+        <div class="card" id="calc" aria-label="Calculator">
+            <div class="screen" id="screen">
+                <div class="history" id="history" aria-live="polite"></div>
+                <div class="display" id="display" aria-live="polite">0</div>
+            </div>
+
+            <div class="grid" role="group" aria-label="Calculator keys">
+                <button class="key fn" data-key="C">C</button>
+                <button class="key fn" data-key="DEL">DEL</button>
+                <button class="key op" data-key="%">%</button>
+                <button class="key op" data-key="/">÷</button>
+
+                <button class="key" data-key="7">7</button>
+                <button class="key" data-key="8">8</button>
+                <button class="key" data-key="9">9</button>
+                <button class="key op" data-key="*">×</button>
+
+                <button class="key" data-key="4">4</button>
+                <button class="key" data-key="5">5</button>
+                <button class="key" data-key="6">6</button>
+                <button class="key op" data-key="-">−</button>
+
+                <button class="key" data-key="1">1</button>
+                <button class="key" data-key="2">2</button>
+                <button class="key" data-key="3">3</button>
+                <button class="key op" data-key="+">+</button>
+
+                <button class="key" data-key="0">0</button>
+                <button class="key" data-key=".">.</button>
+                <button class="key op" data-key="(">(</button>
+                <button class="key op" data-key=")">)</button>
+
+                <button class="key op span-2" data-key="^">^</button>
+                <button class="key accent span-2" id="equals" data-key="=">=</button>
+            </div>
+            <p class="sr-only" id="help">Type with your keyboard: digits, + - * / % ^ ( ) . | Enter = equals | Backspace
+                = delete | Esc = clear.</p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>   
